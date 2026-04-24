@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(32, 32, 51);
+    color: rgb(255, 253, 253);
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background-color: rgb(50, 10, 211);
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+}
+.logo{
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+.nav-links a:hover{
+    color: aquamarine;
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding:80px 8% 0;
+}
+.hero-content{
+    display: flex;
+    justify-content:space-between ;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+.hero-text h1{
+    font-size: 40px;
+    margin: 10px;
+
+}
+.hero-text h3{
+    font-size: 25px;
+    
+}
+.hero-text p{
+    max-width: 500px;
+    margin-bottom: 20px;
+}  
+    .hero-image img {
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    transition: 0.4s;
+}
+.hero-image img:hover {
+    transform: scale(1.05);
+}
+.btn{
+    display: inline-block;
+    background-color: rgb(39, 132, 25);
+    padding: 10px 20px;
+    color: black;
+    text-decoration: none;
+    margin: 150px;
+    transition: 0.3s;
+}
+.btn:hover{
+    transform: translateY(-3px);
+}
+
+.section{
+    padding: 60px 8%;
+}
+.card{
+    background: grey;
+    padding: 20px;
+    margin: 10px 0%;
+}
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 5px 15px rgba(0,0,0,0.4);
+
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+}
+
+.contact-form input, .contact-form textarea {
+    padding: 10px;
+    border: none;
+}
+.contact-form input, .contact-form textarea{
+    padding:10px;
+    border:none;
+    border-radius: 6px;
+    background-color: rgba(255,255,255,0.1);
+    color:white;
+
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+    outline:2px solid gold;
+}
+
+.footer{
+    text-align: center;
+    padding: 20px;
+    background-color: black;
+    color: white;
+}
+#experience{
+    background:rgba(255,255,255,0.05);
+    transition: 0.3s;
+
+}
+#experience:hover{
+    transform:translateY(-5px);
+    box-shadow:0 5px 15px rgba(0,0,0,0.4);
+
+}
+
